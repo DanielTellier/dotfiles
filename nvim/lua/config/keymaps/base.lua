@@ -5,7 +5,7 @@ local rtp = vim.split(vim.o.runtimepath, ",")[1]
 local home = os.getenv('HOME')
 
 wk.add({
-  { "<leader>o", group = "open", mode = "n" }
+  { "<leader>z", group = "open", mode = "n" }
 })
 wk.add({
   { "<leader>e", group = "edit", mode = "n" }
@@ -90,26 +90,26 @@ utils.map('', 'L', '$', { silent = false, desc = "Move to end of line" })
 
 -- Open/Edit
 utils.map(
-  "n", "<leader>oc", "<cmd>e .<cr>", { desc = "Open cwd" }
+  "n", "<leader>zc", "<cmd>e .<cr>", { desc = "Open cwd" }
 )
 utils.map(
-  "n", "<leader>ot", "<cmd>tabnew | tabmove0 | e .<cr>",
+  "n", "<leader>zt", "<cmd>tabnew | tabmove0 | e .<cr>",
   { desc = "Open cwd at first tab" }
 )
 utils.map(
-  "n", "<leader>oT", ":tabnew | tabmove0 | e ",
+  "n", "<leader>zT", ":tabnew | tabmove0 | e ",
   { silent = false, desc = "Open provided path at first tab" }
 )
 utils.map(
-  "n", "<leader>oe", ":e ",
+  "n", "<leader>ze", ":e ",
   { silent = false, desc = "Open provided path" }
 )
 utils.map(
-  "n", "<leader>ov", ":vs | e ",
+  "n", "<leader>zv", ":vs | e ",
   { silent = false, desc = "Open provided path in a vertical split" }
 )
 utils.map(
-  "n", "<leader>oo", ":sp | e ",
+  "n", "<leader>zo", ":sp | e ",
   { silent = false, desc = "Open provided path in a horizontal split" }
 )
 utils.map('n', '<leader>ed', function()
