@@ -23,7 +23,7 @@ export PATH
 ###########
 # ALIASES #
 ###########
-alias supr='sudo apt update; sudo apt upgrade; sudo reboot'
+alias supr='sudo apt update; sudo apt upgrade -y; sudo reboot'
 alias xon='xdg-open'
 
 #############
