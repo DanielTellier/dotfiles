@@ -5,10 +5,13 @@ local rtp = vim.split(vim.o.runtimepath, ",")[1]
 local home = os.getenv('HOME')
 
 wk.add({
-  { "<leader>d", group = "delete", mode = "n" }
+  { "<leader>o", group = "open", mode = "n" }
 })
 wk.add({
   { "<leader>e", group = "edit", mode = "n" }
+})
+wk.add({
+  { "<leader>d", group = "delete", mode = "n" }
 })
 wk.add({
   { "<leader>f", group = "find", mode = "n" }
@@ -67,10 +70,6 @@ utils.map(
   'n', '<c-b>', '<c-b>zz',
   { silent = false, desc = "Go up a page and center." }
 )
-utils.map(
-  "n", "<leader>oo", "o<esc>o<esc>o<esc>k",
-  { desc = "Create a new line with 2 spaces around it" }
-)
 -- Referenced from here: https://github.com/jiangmiao/auto-pairs/blob/master/plugin/auto-pairs.vim#L576
 -- <buffer> (utils.mapbuf in my case) is not working for neovim so cannot do:
 -- vim.g.AutoPairsShortcutJump = "<c-p>"
@@ -89,7 +88,30 @@ utils.map('', 'J', '}', { silent = false, desc = "Move down a paragraph" })
 utils.map('', 'H', '^', { silent = false, desc = "Move to start of line" })
 utils.map('', 'L', '$', { silent = false, desc = "Move to end of line" })
 
--- Edit
+-- Open/Edit
+utils.map(
+  "n", "<leader>oc", "<cmd>e .<cr>", { desc = "Open cwd" }
+)
+utils.map(
+  "n", "<leader>ot", "<cmd>tabnew | tabmove0 | e .<cr>",
+  { desc = "Open cwd at first tab" }
+)
+utils.map(
+  "n", "<leader>oT", ":tabnew | tabmove0 | e ",
+  { silent = false, desc = "Open provided path at first tab" }
+)
+utils.map(
+  "n", "<leader>oe", ":e ",
+  { silent = false, desc = "Open provided path" }
+)
+utils.map(
+  "n", "<leader>ov", ":vs | e ",
+  { silent = false, desc = "Open provided path in a vertical split" }
+)
+utils.map(
+  "n", "<leader>oo", ":sp | e ",
+  { silent = false, desc = "Open provided path in a horizontal split" }
+)
 utils.map('n', '<leader>ed', function()
   utils.open_path(rtp .. '/doc/mydocs.txt')
 end, { desc = "Open my docs" })
