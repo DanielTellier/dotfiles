@@ -7,6 +7,7 @@
     ~/.bashrc_mac: bashrc_mac
     ~/.config/ghostty: ghostty
     ~/.config/nvim: nvim
+    ~/.config/omniwm: omniwm
     ~/.config/wezterm: wezterm
     ~/.dircolors: dircolors
     ~/.gitconfig: gitconfig
