@@ -1198,7 +1198,7 @@ local settings: OmniWMSettings = {
             id = "openCommandPalette.files",
         },
         {
-            binding = "Option+Shift+R",
+            binding = "Option+Shift+A",
             id = "raiseAllFloatingWindows",
         },
         {
@@ -1474,14 +1474,15 @@ local settings: OmniWMSettings = {
         excludedBundleIDs = {},
         fullWidth = false,
         fullWidthIgnoresDock = false,
-        fullWidthNotchMode = "rightOfNotch",
+        fullWidthNotchMode = "leftOfNotch",
         height = 24,
         hideEmptyWorkspaces = false,
         hideInNativeFullscreen = true,
         hoverPreviewsEnabled = true,
         iconOverrides = {},
         notchActiveZoneWidth = 180,
-        notchMode = "moveBelowMenuBar",
+        -- notchMode = "moveBelowMenuBar",
+        notchMode = "fillLeftOfNotch",
         notificationBadgeRefreshIntervalSeconds = 5,
         notificationBadges = "off",
         position = "overlappingMenuBar",
@@ -1507,6 +1508,7 @@ local settings: OmniWMSettings = {
                 type = "main",
             },
             name = "1",
+            displayName = "foo",
         },
         {
             id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F",
@@ -1531,6 +1533,7 @@ local settings: OmniWMSettings = {
                 type = "secondary",
             },
             name = "4",
+            displayName = "goo",
         },
         {
             id = "8B8C45D6-CE9E-41D9-BD50-BE4989D5E3DE",
