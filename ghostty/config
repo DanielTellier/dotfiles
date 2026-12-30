@@ -16,9 +16,9 @@ confirm-close-surface = false
 
 # Keybindings
 # Send "ctrl-t" to the terminal when pressing ctrl-t, ctrl-t
-keybind = ctrl+t>ctrl+t=text:\x14
+#keybind = ctrl+t>ctrl+t=text:\x14
 keybind = ctrl+t>i=new_window
-keybind = ctrl+t>t=new_tab
+keybind = ctrl+t>g=new_tab
 keybind = ctrl+t>p=previous_tab
 keybind = ctrl+t>n=next_tab
 keybind = ctrl+t>comma=move_tab:-1

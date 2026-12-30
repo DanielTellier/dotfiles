@@ -5,7 +5,6 @@
     ~/.bashrc: bashrc
     ~/.bashrc_linux: bashrc_linux
     ~/.bashrc_mac: bashrc_mac
-    ~/.config/aerospace: aerospace
     ~/.config/ghostty: ghostty
     ~/.config/nvim: nvim
     ~/.config/wezterm: wezterm
